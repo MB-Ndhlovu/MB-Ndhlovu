@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Malibongwe Ndhlovu
+# 👋 Hello, I'm Malibongwe Bhekumuzi Ndhlovu
 
 > BSc Mathematical Sciences Student · Systems Builder · Pretoria, SA
 
