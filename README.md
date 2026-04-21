@@ -1,6 +1,6 @@
 # 👋 Hello, I'm Malibongwe Ndhlovu
 
-> BSc Mathematical Sciences Student · Systems Builder · Cape Town, SA
+> BSc Mathematical Sciences Student · Systems Builder · Pretoria, SA
 
 Building things at the intersection of mathematics, statistics, and software engineering.
 
