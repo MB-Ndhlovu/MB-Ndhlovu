@@ -18,7 +18,7 @@ Building things at the intersection of mathematics, statistics, and software eng
 `Git` `Linux` `Docker` `GitHub Actions`
 
 **Currently Learning**
-Quantitative Finance · Algorithmic Trading · Actuarial Science Foundations
+Quantitative Finance · Algorithmic Trading · Data Science
 
 ---
 
